@@ -1,6 +1,6 @@
 {
-  "name": "Appstore",
-  "short_name": "Appstore",
+  "name": "App Store",
+  "short_name": "App Store",
   "start_url": "./index.html",
   "display": "standalone",
   "background_color": "#087FF5",
